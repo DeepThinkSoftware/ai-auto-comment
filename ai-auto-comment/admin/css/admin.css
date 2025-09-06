@@ -1,0 +1,874 @@
+/* Styles généraux */
+.iac-settings-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+/* Styles pour les statuts de licence */
+.iac-premium-badge {
+    display: inline-block;
+    background: #46b450;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.iac-free-badge {
+    display: inline-block;
+    background: #ffb900;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.iac-premium-status, .iac-free-status {
+    margin-bottom: 20px;
+}
+
+.iac-premium-status .dashicons, .iac-free-status .dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    margin-right: 15px;
+    float: left;
+}
+
+.iac-premium-status .dashicons {
+    color: #46b450;
+}
+
+.iac-free-status .dashicons {
+    color: #ffb900;
+}
+
+.iac-premium-features ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.iac-premium-features .dashicons {
+    color: #46b450;
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+/* Améliorations pour les sélecteurs d'articles */
+.iac-post-select-container {
+    position: relative;
+    width: 100%;
+}
+
+.iac-post-select {
+    min-width: 100% !important;
+    max-width: 100% !important;
+    min-height: 120px !important;
+    width: 100% !important;
+}
+
+/* Styles Select2 personnalisés */
+.select2-container {
+    width: 100% !important;
+    min-width: 500px !important;
+}
+
+.select2-container--default .select2-selection--multiple {
+    min-height: 120px !important;
+    border: 1px solid #8c8f94 !important;
+    border-radius: 4px !important;
+    padding: 4px !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__rendered {
+    padding: 0 !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background-color: #2271b1 !important;
+    border: 1px solid #2271b1 !important;
+    color: #fff !important;
+    padding: 4px 8px !important;
+    margin: 2px !important;
+    border-radius: 3px !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+    color: #fff !important;
+    margin-right: 5px !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove:hover {
+    color: #ff6b6b !important;
+}
+
+.select2-dropdown {
+    border: 1px solid #8c8f94 !important;
+    border-radius: 4px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+.select2-results__option {
+    padding: 8px 12px !important;
+}
+
+.select2-results__option--highlighted {
+    background-color: #2271b1 !important;
+    color: #fff !important;
+}
+
+/* Style personnalisé pour les options d'articles */
+.iac-post-option {
+    line-height: 1.4;
+}
+
+.iac-post-option .post-title {
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 2px;
+}
+
+.iac-post-option .post-meta {
+    font-size: 11px;
+    color: #646970;
+    font-style: italic;
+}
+
+.select2-results__option--highlighted .iac-post-option .post-title {
+    color: #fff !important;
+}
+
+.select2-results__option--highlighted .iac-post-option .post-meta {
+    color: #e1e1e1 !important;
+}
+
+/* Styles pour les catégories */
+.iac-category-select {
+    min-width: 100% !important;
+    width: 100% !important;
+}
+
+/* Informations sur la sélection */
+.iac-selection-info {
+    margin-top: 10px;
+}
+
+.iac-selection-stats {
+    background: #f0f6fc;
+    border: 1px solid #c3dcf1;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.iac-selection-stats .selected-count {
+    font-weight: 600;
+    color: #2271b1;
+}
+
+.free-limit-warning {
+    display: block;
+    margin-top: 4px;
+    color: #d63638 !important;
+    font-weight: bold !important;
+}
+
+/* Fallback pour les sélecteurs natifs si Select2 n'est pas disponible */
+select[multiple].iac-post-select:not(.select2-hidden-accessible) {
+    min-height: 120px !important;
+    max-height: 300px !important;
+    width: 100% !important;
+    resize: vertical !important;
+    padding: 8px !important;
+    border: 1px solid #8c8f94 !important;
+    border-radius: 4px !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-size: 13px !important;
+}
+
+select[multiple].iac-category-select:not(.select2-hidden-accessible) {
+    min-height: 80px !important;
+    max-height: 200px !important;
+    width: 100% !important;
+    resize: vertical !important;
+    padding: 8px !important;
+    border: 1px solid #8c8f94 !important;
+    border-radius: 4px !important;
+}
+
+/* Amélioration des options pour les sélecteurs natifs */
+select[multiple] option {
+    padding: 4px 8px !important;
+    margin: 1px 0 !important;
+}
+
+.iac-valid-key {
+    display: inline-block;
+    color: #46b450;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.iac-invalid-key {
+    display: inline-block;
+    color: #dc3232;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* Styles pour les résultats de test d'API */
+.api-test-result .success {
+    color: #46b450;
+    font-weight: bold;
+}
+
+.api-test-result .error {
+    color: #dc3232;
+    font-weight: bold;
+}
+
+/* Styles pour les tâches de génération */
+.iac-task {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.iac-task h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.iac-task-status {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.iac-task-status .status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.iac-task-status .status.pending {
+    background: #f8f8f8;
+    color: #777;
+}
+
+.iac-task-status .status.processing {
+    background: #e5f5fa;
+    color: #00a0d2;
+}
+
+.iac-task-status .status.completed {
+    background: #ecf7ed;
+    color: #46b450;
+}
+
+.iac-task-status .status.failed {
+    background: #fbeaea;
+    color: #dc3232;
+}
+
+.iac-task-details {
+    margin-bottom: 15px;
+}
+
+.iac-comments-preview {
+    margin-top: 15px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 3px;
+}
+
+.iac-comment-preview {
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 3px;
+}
+
+.iac-comment-header {
+    margin-bottom: 5px;
+}
+
+.iac-comment-date {
+    color: #777;
+    font-size: 12px;
+}
+
+.iac-comment-content {
+    margin-top: 5px;
+}
+
+.iac-comment-replies {
+    margin-top: 10px;
+}
+
+/* Styles pour la progression de l'installation des fichiers de licence */
+.aac-file-progress {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.aac-file-progress h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #2271b1;
+    font-weight: 600;
+}
+
+.aac-progress-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.aac-progress-step {
+    display: flex;
+    align-items: flex-start;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.aac-step-icon {
+    margin-right: 12px;
+    min-width: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aac-step-icon .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+.aac-step-icon .spinner {
+    margin: 0;
+    float: none;
+}
+
+.aac-step-content {
+    flex: 1;
+}
+
+.aac-step-label {
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 4px;
+}
+
+.aac-step-message {
+    font-size: 13px;
+    color: #646970;
+    line-height: 1.4;
+}
+
+/* États des étapes */
+.aac-step-success {
+    border-left: 4px solid #46b450;
+    background: #f0f8f0;
+}
+
+.aac-step-error {
+    border-left: 4px solid #dc3232;
+    background: #fef7f1;
+}
+
+.aac-step-warning {
+    border-left: 4px solid #ffb900;
+    background: #fff8e5;
+}
+
+.aac-step-processing {
+    border-left: 4px solid #2271b1;
+    background: #f0f6fc;
+}
+
+.aac-step-success .aac-step-label {
+    color: #1b5e20;
+}
+
+.aac-step-error .aac-step-label {
+    color: #b71c1c;
+}
+
+.aac-step-warning .aac-step-label {
+    color: #e65100;
+}
+
+.aac-step-processing .aac-step-label {
+    color: #1565c0;
+}
+
+/* Améliorations pour le formulaire de licence */
+.aac-licence-form {
+    max-width: 700px;
+    margin: 20px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.aac-licence-status {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 3px;
+}
+
+.aac-licence-status-valid {
+    background-color: #f0f8f0;
+    border-left: 4px solid #46b450;
+}
+
+.aac-licence-status-invalid {
+    background-color: #fef7f1;
+    border-left: 4px solid #ffb900;
+}
+
+.licence-source {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.aac-licence-methods {
+    margin: 20px 0;
+}
+
+.aac-licence-tabs {
+    border-bottom: 1px solid #ccd0d4;
+    margin-bottom: 20px;
+}
+
+.aac-tab-button {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-right: 10px;
+    transition: all 0.2s ease;
+}
+
+.aac-tab-button:hover {
+    background-color: #f0f0f0;
+}
+
+.aac-tab-button.active {
+    border-bottom-color: #2271b1;
+    color: #2271b1;
+    font-weight: bold;
+}
+
+.aac-tab-panel {
+    display: none;
+}
+
+.aac-tab-panel.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.aac-file-info {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 3px;
+    margin-bottom: 20px;
+}
+
+.aac-file-status {
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.aac-file-installed {
+    background: #f0f8f0;
+    border: 1px solid #46b450;
+}
+
+.aac-file-not-installed {
+    background: #fef7f1;
+    border: 1px solid #ffb900;
+}
+
+.aac-file-installed .dashicons-yes {
+    color: #46b450;
+}
+
+.aac-file-not-installed .dashicons-no {
+    color: #dc3232;
+}
+
+.aac-online-info {
+    background: #e8f4f8;
+    border: 1px solid #2271b1;
+    border-radius: 3px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.aac-licence-status p,
+.aac-file-status {
+    margin: 0.5em 0;
+}
+
+.aac-licence-status .dashicons,
+.aac-file-status .dashicons {
+    margin-right: 5px;
+}
+
+.aac-form-group {
+    margin-bottom: 15px;
+}
+
+.aac-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.aac-form-actions {
+    margin-top: 20px;
+}
+
+.aac-form-actions .button {
+    margin-right: 10px;
+}
+
+.aac-licence-info {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* Améliorations responsives */
+@media screen and (max-width: 782px) {
+    .select2-container {
+        min-width: 100% !important;
+    }
+    
+    .iac-post-select-container {
+        margin-bottom: 10px;
+    }
+    
+    .iac-selection-info .description {
+        font-size: 12px;
+    }
+    
+    .aac-progress-step {
+        flex-direction: column;
+        text-align: left;
+    }
+    
+    .aac-step-icon {
+        margin-right: 0;
+        margin-bottom: 8px;
+        justify-content: flex-start;
+    }
+    
+    .aac-licence-tabs {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    .aac-tab-button {
+        flex: 1;
+        text-align: center;
+        margin: 0 2px 5px 0;
+        padding: 8px 12px;
+    }
+}
+
+/* Animation pour les avertissements */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.notice.is-dismissible {
+    animation: slideIn 0.3s ease-out;
+}
+
+/* Styles pour les recherches en temps réel */
+.select2-search--dropdown .select2-search__field {
+    padding: 6px 8px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 3px !important;
+    font-size: 13px !important;
+}
+
+.select2-search--dropdown .select2-search__field:focus {
+    border-color: #2271b1 !important;
+    box-shadow: 0 0 0 1px #2271b1 !important;
+    outline: none !important;
+}
+
+/* Loader amélioré */
+.select2-results__option.loading-results {
+    text-align: center;
+    color: #646970;
+    padding: 20px !important;
+}
+
+/* Messages d'état */
+.select2-results__message {
+    padding: 15px !important;
+    text-align: center !important;
+    color: #646970 !important;
+    font-style: italic !important;
+}
+
+/* Amélioration de l'accessibilité */
+.select2-container--default .select2-selection--multiple:focus {
+    border-color: #2271b1 !important;
+    box-shadow: 0 0 0 1px #2271b1 !important;
+    outline: none !important;
+}
+
+/* Styles pour les liens d'aide */
+.iac-help-link {
+    color: #2271b1;
+    text-decoration: none;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.iac-help-link:hover {
+    color: #135e96;
+    text-decoration: underline;
+}
+
+/* Styles pour les tooltips */
+.iac-tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+.iac-tooltip:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: #fff;
+    padding: 6px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 0;
+    animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+/* Fix pour WordPress admin */
+.wp-admin .select2-container {
+    z-index: 999999 !important;
+}
+
+.wp-admin .select2-dropdown {
+    z-index: 999999 !important;
+}
+
+/* Styles pour les indicateurs de statut de licence */
+.dts-licence-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.dts-licence-status-active {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.dts-licence-status-expired {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.dts-licence-status-suspended {
+    background-color: #fff3cd;
+    color: #997404;
+}
+
+/* Styles pour les transitions fluides */
+.aac-licence-form * {
+    transition: all 0.2s ease;
+}
+
+.button:disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+}
+
+/* Amélioration de l'espacement et de la lisibilité */
+.aac-file-progress + .aac-form-group {
+    margin-top: 20px;
+}
+
+.aac-progress-step:last-child {
+    margin-bottom: 0;
+}
+
+/* Styles pour les messages de statut en temps réel */
+.aac-real-time-status {
+    position: fixed;
+    top: 50px;
+    right: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 100000;
+    max-width: 300px;
+    animation: slideInRight 0.3s ease;
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.aac-real-time-status.success {
+    border-left: 4px solid #46b450;
+}
+
+.aac-real-time-status.error {
+    border-left: 4px solid #dc3232;
+}
+
+.aac-real-time-status.warning {
+    border-left: 4px solid #ffb900;
+}
+/* Styles pour l'affichage des erreurs - À ajouter dans admin.css */
+
+.aac-errors-display {
+    margin: 15px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    max-height: 300px;
+    overflow-y: auto;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.aac-errors-display h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+    font-size: 14px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+}
+
+.aac-error-item {
+    margin: 3px 0;
+    padding: 5px 8px;
+    border-radius: 3px;
+    line-height: 1.4;
+}
+
+.aac-error-item .time {
+    color: #666;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.aac-error-item .message {
+    color: #333;
+}
+
+/* Types d'erreurs */ 
+.aac-error-item.aac-info {
+    background: #e7f3ff;
+    border-left: 3px solid #2196F3;
+}
+
+.aac-error-item.aac-success {
+    background: #e8f5e8;
+    border-left: 3px solid #4CAF50;
+}
+
+.aac-error-item.aac-warning {
+    background: #fff3cd;
+    border-left: 3px solid #ff9800;
+}
+
+.aac-error-item.aac-error {
+    background: #f8d7da;
+    border-left: 3px solid #dc3545;
+}
+
+/* Mise à jour des styles de tâches existants */
+.iac-task-results .aac-errors-display {
+    margin-top: 10px;
+    background: #fff;
+    border: 1px solid #e1e1e1;
+}
+
+.iac-task-error .aac-errors-display {
+    background: #fff5f5;
+    border: 1px solid #fecaca;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .aac-errors-display {
+        font-size: 11px;
+        max-height: 200px;
+    }
+    
+    .aac-error-item {
+        padding: 3px 5px;
+    }
+}
